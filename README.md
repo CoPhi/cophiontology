@@ -1,5 +1,8 @@
 # CoPhi ontology
 
+> **About this guide**  
+> LuCa, an AI agent powered by OpenAI models, generated this guide from the ontology definitions in [cophi.ttl](cophi.ttl). The worked example is illustrative. For the authoritative definitions of CoPhi classes and properties, consult the Turtle file directly.
+
 [**cophi.ttl**](cophi.ttl) is an experimental OWL vocabulary for computational philology, serialized in RDF Turtle. It lets editors distinguish what they see in a document, what they establish in a text, and what they analyze linguistically.
 
 ## One word, three layers
